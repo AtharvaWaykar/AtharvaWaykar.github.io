@@ -214,7 +214,9 @@ export const projects = [
     ],
     tags: ["PyTorch", "Pyro", "Vertex AI", "Feature Engineering", "Simulation"],
     media: [],
-    links: [],
+    links: [
+      { label: "GitHub repo", href: "https://github.com/AtharvaWaykar/LolModel.git" },
+    ],
   },
   {
     title: "Flight Control DBMS",
