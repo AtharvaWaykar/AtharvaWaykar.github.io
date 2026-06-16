@@ -296,6 +296,7 @@ body[data-page="skills"] .site-nav a[data-nav="skills"] {
 
 .project-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
 }
 
 .project-card {
@@ -303,6 +304,7 @@ body[data-page="skills"] .site-nav a[data-nav="skills"] {
   display: grid;
   gap: 14px;
   position: relative;
+  align-self: start;
 }
 
 .project-card::before {
