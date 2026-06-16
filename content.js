@@ -41,17 +41,67 @@ export const stats = [
   },
 ];
 
-export const experience = {
-  organization: "Experimental Flights",
-  role: "GATech VIP Undergraduate Researcher",
-  timeframe: "August 2023 - January 2026",
-  location: "Georgia Institute of Technology",
-  bullets: [
-    "Led a 20+ member team on UAV wildfire detection and reconnaissance work.",
-    "Built a React app for live drone monitoring, GPS tracking, and video streaming.",
-    "Improved the cloud pipeline to cut latency by 50%.",
-  ],
-};
+export const experiences = [
+  {
+    organization: "Experimental Flights",
+    role: "GATech VIP Undergraduate Researcher",
+    timeframe: "August 2023 - January 2026",
+    location: "Georgia Institute of Technology",
+    bullets: [
+      "Led a 20+ member team on UAV wildfire detection and reconnaissance work.",
+      "Built a React app for live drone monitoring, GPS tracking, and video streaming.",
+      "Improved the cloud pipeline to cut latency by 50%.",
+    ],
+  },
+  {
+    organization: "Sam's Club",
+    role: "Member Assistant",
+    timeframe: "May 2023 - August 2023",
+    location: "",
+    bullets: [
+      "Helped customers find products around the store.",
+      "Assisted with cart management and member support.",
+    ],
+  },
+  {
+    organization: "Alliance Engineering, Planning + Surveying",
+    role: "Intern",
+    timeframe: "Feb 2022 - May 2022",
+    location: "Alpharetta, Georgia, United States",
+    bullets: [
+      "Revised stormwater and sanitary sewer plans.",
+      "Learned more CAD tools including AutoCAD and Civil 3D.",
+      "Assisted with hydrology reports and land planning problem-solving.",
+      "Planned drone and LiDAR land mapping support for the survey team.",
+      "Completed 80+ internship hours.",
+    ],
+  },
+  {
+    organization: "California Pizza Kitchen",
+    role: "Take Out Waiter",
+    timeframe: "May 2022 - August 2022",
+    location: "",
+    bullets: [
+      "Worked in a fast-paced environment while fulfilling thousands of orders.",
+      "Handled customer service over the phone and in the restaurant.",
+    ],
+  },
+  {
+    organization: "iVue Robotics",
+    role: "Intern",
+    timeframe: "Aug 2021 - Dec 2021",
+    location: "Cumming, Georgia, United States",
+    bullets: [
+      "Joined software team meetings on drone physics and human-detection systems.",
+      "Developed a laser tag module that could fly a drone and play laser tag.",
+      "Used multimeters and soldering irons while learning electrical concepts.",
+      "Worked with an electrical engineer on drone and small module development.",
+      "Completed 80 hours of internship work.",
+    ],
+  },
+];
+
+export const experience = experiences[0];
 
 export const certifications = [
   {

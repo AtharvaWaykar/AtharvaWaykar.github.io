@@ -447,6 +447,19 @@ body[data-page="skills"] .site-nav a[data-nav="skills"] {
   padding: 18px;
 }
 
+.experience-card {
+  display: grid;
+  gap: 16px;
+}
+
+.experience-entry {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
 .experience-top {
   display: flex;
   justify-content: space-between;

@@ -1,4 +1,4 @@
-import { certifications, experience, projects, skills } from "./content.js";
+import { certifications, experiences, projects, skills } from "./content.js";
 
 const bodyPage = document.body.dataset.page;
 const projectGrid = document.querySelector("#project-grid");
@@ -40,6 +40,10 @@ function mediaImageStyle(media) {
   }
 
   return "";
+}
+
+function formatExperienceMeta(item) {
+  return item.location ? `${item.location} - ${item.timeframe}` : item.timeframe;
 }
 
 function renderProjects() {
@@ -126,26 +130,32 @@ function projectCompactMedia(project) {
 function renderExperience() {
   if (!experienceCard) return;
 
-  experienceCard.innerHTML = `
-    <div class="experience-top">
-      <div>
-        <p class="eyebrow">${experience.organization}</p>
-        <h2 class="experience-role">${experience.role}</h2>
-        <p class="experience-company">${experience.location} - ${experience.timeframe}</p>
-      </div>
-    </div>
-    <div class="timeline">
-      ${experience.bullets
-        .map(
-          (bullet) => `
-            <article class="timeline-item">
-              <p>${bullet}</p>
-            </article>
-          `,
-        )
-        .join("")}
-    </div>
-  `;
+  experienceCard.innerHTML = experiences
+    .map(
+      (item) => `
+        <article class="experience-entry">
+          <div class="experience-top">
+            <div>
+              <p class="eyebrow">${item.organization}</p>
+              <h2 class="experience-role">${item.role}</h2>
+              <p class="experience-company">${formatExperienceMeta(item)}</p>
+            </div>
+          </div>
+          <div class="timeline">
+            ${item.bullets
+              .map(
+                (bullet) => `
+                  <article class="timeline-item">
+                    <p>${bullet}</p>
+                  </article>
+                `,
+              )
+              .join("")}
+          </div>
+        </article>
+      `,
+    )
+    .join("");
 }
 
 function renderCertifications() {
