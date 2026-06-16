@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">OmniDetect - Base vs Trained ResNet-50 | ArtiFact Unseen Test Set</title>
+  <desc id="desc">Dashboard comparing base and trained ResNet-50 image detection performance, ROC curves, and confusion matrices.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font: 700 26px Arial, Helvetica, sans-serif; fill: #111827; }
+    .panel-title { font: 700 20px Arial, Helvetica, sans-serif; fill: #111827; }
+    .label { font: 16px Arial, Helvetica, sans-serif; fill: #111827; }
+    .small { font: 14px Arial, Helvetica, sans-serif; fill: #111827; }
+    .tiny { font: 13px Arial, Helvetica, sans-serif; fill: #111827; }
+    .axis { stroke: #cbd5e1; stroke-dasharray: 5 5; stroke-width: 1; }
+    .border { stroke: #d1d5db; stroke-width: 1.2; fill: none; }
+    .base { fill: #8a9099; }
+    .trained { fill: #3b82f6; }
+    .green { fill: #44a06f; }
+    .roc-base { stroke: #6b7280; stroke-width: 4; fill: none; }
+    .roc-trained { stroke: #1d66f2; stroke-width: 4; fill: none; }
+    .roc-fill { fill: #dbeafe; opacity: 0.75; }
+    .cm-dark { fill: #050505; }
+    .cm-light { fill: #eff6ff; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1200"/>
+  <text class="title" x="800" y="34" text-anchor="middle">OmniDetect — Base vs Trained ResNet-50 | ArtiFact Unseen Test Set (25k/class)</text>
+
+  <!-- Top left metrics panel -->
+  <g transform="translate(60,70)">
+    <rect class="border" x="0" y="0" width="980" height="430" rx="0"/>
+    <text class="panel-title" x="490" y="40" text-anchor="middle">Performance Metrics — ArtiFact Unseen Test Set</text>
+    <!-- grid lines -->
+    <line class="axis" x1="40" y1="360" x2="940" y2="360"/>
+    <line class="axis" x1="40" y1="290" x2="940" y2="290"/>
+    <line class="axis" x1="40" y1="220" x2="940" y2="220"/>
+    <line class="axis" x1="40" y1="150" x2="940" y2="150"/>
+    <line class="axis" x1="40" y1="80" x2="940" y2="80"/>
+    <text class="small" x="0" y="238" transform="rotate(-90 0 238)">Score</text>
+
+    <!-- bars -->
+    <g transform="translate(80,0)">
+      <!-- metric 1 -->
+      <rect class="base" x="0" y="218" width="48" height="142"/>
+      <rect class="trained" x="54" y="111" width="48" height="249" opacity="0.95"/>
+      <text class="tiny" x="24" y="210" text-anchor="middle" font-weight="700" fill="#6b7280">0.491</text>
+      <text class="tiny" x="78" y="103" text-anchor="middle" font-weight="700" fill="#2563eb">0.792</text>
+      <text class="label" x="52" y="390" text-anchor="middle">Accuracy</text>
+
+      <!-- metric 2 -->
+      <rect class="base" x="175" y="237" width="48" height="123"/>
+      <rect class="trained" x="229" y="118" width="48" height="242" opacity="0.95"/>
+      <text class="tiny" x="199" y="229" text-anchor="middle" font-weight="700" fill="#6b7280">0.413</text>
+      <text class="tiny" x="253" y="111" text-anchor="middle" font-weight="700" fill="#2563eb">0.765</text>
+      <text class="label" x="227" y="390" text-anchor="middle">Precision</text>
+
+      <!-- metric 3 -->
+      <rect class="base" x="350" y="340" width="48" height="20"/>
+      <rect class="trained" x="404" y="107" width="48" height="253" opacity="0.95"/>
+      <text class="tiny" x="374" y="333" text-anchor="middle" font-weight="700" fill="#6b7280">0.042</text>
+      <text class="tiny" x="428" y="100" text-anchor="middle" font-weight="700" fill="#2563eb">0.844</text>
+      <text class="label" x="402" y="390" text-anchor="middle">Recall</text>
+
+      <!-- metric 4 -->
+      <rect class="base" x="525" y="334" width="48" height="26"/>
+      <rect class="trained" x="579" y="119" width="48" height="241" opacity="0.95"/>
+      <text class="tiny" x="549" y="327" text-anchor="middle" font-weight="700" fill="#6b7280">0.077</text>
+      <text class="tiny" x="603" y="112" text-anchor="middle" font-weight="700" fill="#2563eb">0.803</text>
+      <text class="label" x="577" y="390" text-anchor="middle">F1 Score</text>
+
+      <!-- metric 5 -->
+      <rect class="base" x="700" y="231" width="48" height="129"/>
+      <rect class="trained" x="754" y="93" width="48" height="267" opacity="0.95"/>
+      <text class="tiny" x="724" y="223" text-anchor="middle" font-weight="700" fill="#6b7280">0.426</text>
+      <text class="tiny" x="778" y="86" text-anchor="middle" font-weight="700" fill="#2563eb">0.880</text>
+      <text class="label" x="752" y="390" text-anchor="middle">AUC-ROC</text>
+    </g>
+    <g transform="translate(765,78)">
+      <rect class="base" x="0" y="0" width="18" height="18"/>
+      <text class="small" x="28" y="14">Base ResNet-50</text>
+      <rect class="trained" x="0" y="28" width="18" height="18"/>
+      <text class="small" x="28" y="42">Trained ResNet-50</text>
+    </g>
+  </g>
+
+  <!-- Improvement panel -->
+  <g transform="translate(1140,70)">
+    <rect class="border" x="0" y="0" width="400" height="430" rx="0"/>
+    <text class="panel-title" x="200" y="36" text-anchor="middle">Δ Improvement</text>
+    <text class="panel-title" x="200" y="58" text-anchor="middle">(Trained − Base)</text>
+    <g transform="translate(20,78)">
+      <rect class="green" x="0" y="40" width="320" height="60"/>
+      <rect class="green" x="0" y="114" width="248" height="60"/>
+      <rect class="green" x="0" y="188" width="296" height="60"/>
+      <rect class="green" x="0" y="262" width="139" height="60"/>
+      <rect class="green" x="0" y="336" width="120" height="60"/>
+      <text class="small" x="-8" y="76" text-anchor="end">AUC-ROC</text>
+      <text class="small" x="-8" y="150" text-anchor="end">F1 Score</text>
+      <text class="small" x="-8" y="224" text-anchor="end">Recall</text>
+      <text class="small" x="-8" y="298" text-anchor="end">Precision</text>
+      <text class="small" x="-8" y="372" text-anchor="end">Accuracy</text>
+      <text class="small" x="322" y="78" font-weight="700">+0.454</text>
+      <text class="small" x="250" y="152" font-weight="700">+0.726</text>
+      <text class="small" x="298" y="226" font-weight="700">+0.802</text>
+      <text class="small" x="141" y="300" font-weight="700">+0.352</text>
+      <text class="small" x="122" y="374" font-weight="700">+0.301</text>
+      <line class="axis" x1="0" y1="390" x2="340" y2="390"/>
+      <text class="tiny" x="170" y="412" text-anchor="middle">Score Difference</text>
+    </g>
+  </g>
+
+  <!-- ROC panel -->
+  <g transform="translate(60,545)">
+    <rect class="border" x="0" y="0" width="430" height="560" rx="0"/>
+    <text class="panel-title" x="215" y="38" text-anchor="middle">ROC Curves — ArtiFact (Unseen)</text>
+    <line class="axis" x1="55" y1="500" x2="390" y2="500"/>
+    <line class="axis" x1="55" y1="430" x2="390" y2="430"/>
+    <line class="axis" x1="55" y1="360" x2="390" y2="360"/>
+    <line class="axis" x1="55" y1="290" x2="390" y2="290"/>
+    <line class="axis" x1="55" y1="220" x2="390" y2="220"/>
+    <line class="axis" x1="55" y1="150" x2="390" y2="150"/>
+    <line class="axis" x1="55" y1="80" x2="390" y2="80"/>
+    <path class="roc-fill" d="M55,500 C75,420 115,330 155,280 C195,220 245,170 390,80 L390,500 Z"/>
+    <path class="roc-base" d="M55,500 C85,460 110,440 130,410 C160,375 190,350 220,320 C260,285 300,250 340,200 C360,175 375,130 390,80"/>
+    <path class="roc-trained" d="M55,500 C70,360 95,300 125,255 C155,220 190,175 225,145 C265,115 300,100 345,88 C365,83 380,80 390,80"/>
+    <path d="M55,500 L390,80" stroke="#111827" stroke-dasharray="7 5" stroke-width="2"/>
+    <text class="small" x="250" y="530">False Positive Rate</text>
+    <text class="small" transform="rotate(-90 18 300)" x="18" y="300">True Positive Rate</text>
+    <rect x="230" y="468" width="18" height="4" fill="#6b7280"/>
+    <text class="tiny" x="255" y="474">Base (AUC=0.426)</text>
+    <rect x="230" y="490" width="18" height="4" fill="#1d66f2"/>
+    <text class="tiny" x="255" y="496">Trained (AUC=0.880)</text>
+    <line x1="230" y1="511" x2="248" y2="511" stroke="#111827" stroke-dasharray="7 5" stroke-width="2"/>
+    <text class="tiny" x="255" y="516">Random</text>
+  </g>
+
+  <!-- Base CM -->
+  <g transform="translate(540,545)">
+    <rect class="border" x="0" y="0" width="440" height="560" rx="0"/>
+    <text class="panel-title" x="220" y="38" text-anchor="middle">Confusion Matrix</text>
+    <text class="panel-title" x="220" y="60" text-anchor="middle">Base ResNet-50</text>
+    <rect class="cm-dark" x="85" y="80" width="140" height="185"/>
+    <rect class="cm-light" x="225" y="80" width="140" height="185"/>
+    <rect class="cm-dark" x="85" y="265" width="140" height="185"/>
+    <rect class="cm-light" x="225" y="265" width="140" height="185"/>
+    <line x1="225" y1="80" x2="225" y2="450" stroke="#ffffff" stroke-width="1"/>
+    <line x1="85" y1="265" x2="365" y2="265" stroke="#ffffff" stroke-width="1"/>
+    <text class="small" x="50" y="170" transform="rotate(-90 50 170)">Real</text>
+    <text class="small" x="50" y="355" transform="rotate(-90 50 355)">AI</text>
+    <text class="small" x="155" y="485" text-anchor="middle">Real</text>
+    <text class="small" x="295" y="485" text-anchor="middle">AI</text>
+    <text class="small" x="220" y="520" text-anchor="middle">Predicted</text>
+    <text class="small" x="20" y="320" transform="rotate(-90 20 320)">Actual</text>
+    <text x="155" y="185" font-family="Arial" font-size="18" fill="#ffffff" text-anchor="middle">23499</text>
+    <text x="295" y="185" font-family="Arial" font-size="18" fill="#222222" text-anchor="middle">1501</text>
+    <text x="155" y="370" font-family="Arial" font-size="18" fill="#ffffff" text-anchor="middle">23943</text>
+    <text x="295" y="370" font-family="Arial" font-size="18" fill="#222222" text-anchor="middle">1057</text>
+  </g>
+
+  <!-- Trained CM -->
+  <g transform="translate(1000,545)">
+    <rect class="border" x="0" y="0" width="440" height="560" rx="0"/>
+    <text class="panel-title" x="220" y="38" text-anchor="middle">Confusion Matrix</text>
+    <text class="panel-title" x="220" y="60" text-anchor="middle">Trained ResNet-50</text>
+    <rect class="cm-light" x="85" y="80" width="140" height="185"/>
+    <rect x="225" y="80" width="140" height="185" fill="#dbeafe"/>
+    <rect x="85" y="265" width="140" height="185" fill="#dbeafe"/>
+    <rect x="225" y="265" width="140" height="185" fill="#0f4f9d"/>
+    <line x1="225" y1="80" x2="225" y2="450" stroke="#ffffff" stroke-width="1"/>
+    <line x1="85" y1="265" x2="365" y2="265" stroke="#ffffff" stroke-width="1"/>
+    <text class="small" x="50" y="170" transform="rotate(-90 50 170)">Real</text>
+    <text class="small" x="50" y="355" transform="rotate(-90 50 355)">AI</text>
+    <text class="small" x="155" y="485" text-anchor="middle">Real</text>
+    <text class="small" x="295" y="485" text-anchor="middle">AI</text>
+    <text class="small" x="220" y="520" text-anchor="middle">Predicted</text>
+    <text class="small" x="20" y="320" transform="rotate(-90 20 320)">Actual</text>
+    <text x="155" y="185" font-family="Arial" font-size="18" fill="#ffffff" text-anchor="middle">18510</text>
+    <text x="295" y="185" font-family="Arial" font-size="18" fill="#222222" text-anchor="middle">6490</text>
+    <text x="155" y="370" font-family="Arial" font-size="18" fill="#222222" text-anchor="middle">3890</text>
+    <text x="295" y="370" font-family="Arial" font-size="18" fill="#ffffff" text-anchor="middle">21110</text>
+  </g>
+</svg>

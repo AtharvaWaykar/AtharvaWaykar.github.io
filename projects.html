@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atharva Waykar | Projects</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="projects">
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">AW</span>
+          <span class="brand-copy">
+            <strong>Atharva Waykar</strong>
+            <span>Portfolio</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="projects.html" data-nav="projects">Projects</a>
+          <a href="experience.html" data-nav="experience">Experience</a>
+          <a href="certifications.html" data-nav="certifications">Certifications</a>
+          <a href="skills.html" data-nav="skills">Skills</a>
+        </nav>
+        <a class="button button-small" href="resume.pdf" download>Resume</a>
+      </div>
+    </header>
+
+    <main class="container page-main">
+      <section class="page-heading">
+        <p class="eyebrow">Projects</p>
+        <h1>Selected work</h1>
+        <p>A short overview of the products and systems I have built.</p>
+      </section>
+
+      <section class="project-grid" id="project-grid"></section>
+    </main>
+
+    <div class="project-modal" id="project-modal" aria-labelledby="modal-title" aria-hidden="true" hidden>
+      <div class="modal-shell">
+        <button class="modal-close" type="button" data-close-modal>Close</button>
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Project</p>
+            <h2 id="modal-title"></h2>
+            <p id="modal-subtitle"></p>
+          </div>
+          <div class="tag-row" id="modal-tags"></div>
+        </div>
+        <div class="modal-body">
+          <section class="modal-media" id="modal-media"></section>
+          <aside class="modal-aside">
+            <div class="detail-block">
+              <h3>Summary</h3>
+              <ul class="detail-list" id="modal-bullets"></ul>
+            </div>
+            <div class="detail-block">
+              <h3>Links</h3>
+              <div class="link-stack" id="modal-links"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div class="footer-links">
+          <a href="mailto:atharvawaykarapp@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/atharva-waykar/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/AtharvaWaykar" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
