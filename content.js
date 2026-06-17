@@ -165,7 +165,9 @@ export const projects = [
         fit: "contain",
       },
     ],
-    links: [],
+    links: [
+      { label: "GitHub repo", href: "https://github.com/AtharvaWaykar/OmniDetect" },
+    ],
   },
   {
     title: "VectorStore",
