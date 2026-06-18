@@ -203,7 +203,9 @@ export const projects = [
     ],
     tags: ["Google Cloud", "Pub/Sub", "Firestore", "FFmpeg", "HLS", "RTMP"],
     media: [],
-    links: [],
+    links: [
+      { label: "GitHub repo", href: "https://github.com/AtharvaWaykar/drone-video-simulator" },
+    ],
   },
   {
     title: "League of Legends ML Win Predictor",
